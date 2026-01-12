@@ -35,7 +35,7 @@ date, and sender information.
 please download the notebook or open it directly in Google Colab.
 
 ## Open in Google Colab
-https://colab.research.google.com/drive/1tqYEZV6Y4rsSKDpgWxgpFuur1DhV6bnq#scrollTo=PDiH-pf7zyvO
+https://colab.research.google.com/drive/1tqYEZV6Y4rsSKDpgWxgpFuur1DhV6bnq?usp=sharing
 
 ## Conclusion
 This project provides actionable insights into employee sentiment and
